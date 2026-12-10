@@ -925,3 +925,132 @@ body.theme-luka .template-credit {
     transition: none;
   }
 }
+
+/* The homepage uses a flexible reading column beside the profile. */
+body.theme-luka .nav-container,
+body.theme-luka .wrapper { max-width: 84rem; }
+body.theme-luka .wrapper {
+  display: grid;
+  grid-template-columns: minmax(13rem, 19rem) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  padding: 0 clamp(1.25rem, 4vw, 4rem);
+  box-sizing: border-box;
+}
+body.theme-luka .sidebar {
+  position: sticky;
+  top: 3.75rem;
+  width: auto;
+}
+body.theme-luka .content {
+  width: 100%;
+  margin: 0;
+  padding: 6.75rem 0 3rem;
+  font-size: 1.125rem;
+}
+body.theme-luka .section-title { font-size: 1.75rem; }
+body.theme-luka .institution-logo { width: 3rem; height: 3rem; object-fit: contain; }
+body.theme-luka .collaboration-note {
+  padding: .8rem 1rem;
+  border-left: .18rem solid currentColor;
+  background: color-mix(in srgb, currentColor 6%, transparent);
+  border-radius: .4rem;
+}
+body.theme-luka .cv-button {
+  display: inline-block;
+  padding: .55em 1em;
+  border-radius: 2em;
+  background: #a95636;
+  color: white;
+}
+@media (max-width: 52rem) {
+  body.theme-luka .wrapper { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  body.theme-luka .sidebar { position: static; height: auto; overflow: visible; padding: 5rem 0 0; }
+  body.theme-luka .content { padding: 2rem 0 3rem; }
+  body.theme-luka .experience-content { display: block; }
+}
+
+body.theme-luka .research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem;
+}
+body.theme-luka .research-card {
+  padding: 1.2rem;
+  border: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+  border-radius: 1rem;
+  background: color-mix(in srgb, currentColor 3%, transparent);
+}
+body.theme-luka .research-card h3,
+body.theme-luka .research-publications h3 { margin: 0 0 .4rem; font: 600 1.05em/1.4 Inter, sans-serif; }
+body.theme-luka .research-card h3 a { color: inherit; }
+body.theme-luka .research-card p,
+body.theme-luka .research-publications p { margin: 0 0 .75rem; opacity: .8; }
+body.theme-luka .research-actions { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+body.theme-luka .research-pill,
+body.theme-luka .venue-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: .35em;
+  padding: .2em .7em;
+  border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+  border-radius: 999px;
+  font-size: .85rem;
+  text-decoration: none;
+}
+body.theme-luka .venue-pill {
+  color: var(--accent, #a95636);
+  background: color-mix(in srgb, currentColor 8%, transparent);
+  font-weight: 600;
+}
+body.theme-luka .research-publications { list-style: none; margin: 0 0 1rem; padding: 0; }
+body.theme-luka .research-publications > li { padding: 1rem 0; }
+body.theme-luka .research-publications > li + li { border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); }
+
+/* Bilibili palette for the homepage preview. */
+:root {
+  --bili-white: #ffffff;
+  --bili-blue: #00a1d6;
+  --bili-pink: #fb7299;
+  --bili-link: #006c90;
+}
+:root:not([data-theme="dark"]) {
+  --luka-bg: var(--bili-white);
+  --luka-surface: var(--bili-white);
+  --luka-text: #303743;
+  --luka-heading: #202834;
+  --luka-secondary: #555f6e;
+  --luka-accent: var(--bili-blue);
+  --luka-accent-text: var(--bili-link);
+  --luka-accent-soft: #e7f7fc;
+  --luka-hairline: #dfeaf0;
+  --luka-border: #b6e5f4;
+  --luka-card-shadow: #00a1d619;
+}
+body.theme-luka .collaboration-note { border-color: var(--bili-pink); background: #fb72991c; }
+body.theme-luka .cv-button { background: var(--bili-blue); color: #13242d; }
+body.theme-luka .research-card { border-color: var(--luka-border); background: color-mix(in srgb, var(--bili-blue) 4%, var(--luka-surface)); }
+body.theme-luka .venue-pill { border-color: var(--bili-pink); background: #fb729922; color: var(--luka-heading); }
+body.theme-luka .institution-logo[src*="hawaii-official"] { width: 5rem; }
+
+:root:not([data-theme="dark"]) body.theme-luka .top-nav {
+  background: linear-gradient(105deg, #e0f6ff 5%, #ffffff 53%, #ffe4ee 100%);
+  border-bottom-color: #bbebfb;
+}
+body.theme-luka .profile-card {
+  padding: 1.1rem .65rem;
+  border-radius: 1.25rem;
+  background: linear-gradient(150deg, #00a1d626, #fb72992b);
+}
+body.theme-luka .section-title {
+  border-bottom: 2px solid transparent;
+  border-image: linear-gradient(90deg, var(--bili-blue), var(--bili-pink), var(--luka-hairline) 85%) 1;
+}
+body.theme-luka .research-card {
+  background: color-mix(in srgb, var(--bili-blue) 13%, var(--luka-surface));
+}
+body.theme-luka .research-card:nth-child(even) {
+  border-color: color-mix(in srgb, var(--bili-pink) 48%, var(--luka-hairline));
+  background: color-mix(in srgb, var(--bili-pink) 15%, var(--luka-surface));
+}
+body.theme-luka #education .institution-logo { width: 3.6rem; height: 3.6rem; }
+body.theme-luka #education .institution-logo[src*="hawaii-vertical"] { padding: .15rem; }
