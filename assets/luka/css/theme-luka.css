@@ -1054,3 +1054,13 @@ body.theme-luka .research-card:nth-child(even) {
 }
 body.theme-luka #education .institution-logo { width: 3.6rem; height: 3.6rem; }
 body.theme-luka #education .institution-logo[src*="hawaii-vertical"] { padding: .15rem; }
+
+@media (max-width: 36rem) {
+  body.theme-luka .research-grid { grid-template-columns: minmax(0, 1fr); }
+  body.theme-luka .research-card { padding: 1rem; }
+  body.theme-luka .research-card h3,
+  body.theme-luka .research-publications h3 { overflow-wrap: anywhere; }
+  body.theme-luka .research-pill { min-height: 2.25rem; box-sizing: border-box; }
+  body.theme-luka #education .experience-item { gap: .75rem; }
+  body.theme-luka #education .institution-logo { width: 3rem; height: 3rem; box-sizing: border-box; }
+}
