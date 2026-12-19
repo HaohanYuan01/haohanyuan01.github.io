@@ -1,0 +1,47 @@
+---
+layout: null
+permalink: /visitors/
+analytics: false
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Aggregated visitor statistics for Haohan Yuan's homepage.">
+  <title>Visitor Stats · Haohan Yuan</title>
+  <link rel="icon" href="/assets/luka/img/nailong-favicon.png">
+  <link rel="stylesheet" href="/assets/visitor-stats.css">
+  <script defer src="/assets/visitor-world-map.js"></script>
+  <script defer src="/assets/visitor-stats.js"></script>
+</head>
+<body>
+  <main>
+    <nav><a href="/">← Haohan Yuan</a><a href="https://haohanyuan01.goatcounter.com/">GoatCounter ↗</a></nav>
+    <header>
+      <div><h1>Visitor Stats</h1><p>Traffic to my academic homepage</p></div>
+      <div class="periods" aria-label="Date range">
+        <button type="button" data-range="7">7 days</button>
+        <button type="button" data-range="30" aria-pressed="true">30 days</button>
+        <button type="button" data-range="90">90 days</button>
+      </div>
+    </header>
+    <section class="summary" aria-label="Summary">
+      <article><span>Recorded visits</span><strong id="visits">—</strong></article>
+      <article><span>Countries &amp; regions</span><strong id="countries">—</strong></article>
+      <article><span>Top country</span><strong id="top-country">—</strong></article>
+    </section>
+    <section class="panel">
+      <div class="panel-heading"><h2>Visitors around the world</h2><span id="dates" class="muted"></span></div>
+      <div id="map" aria-label="World map shaded by visitor count"></div>
+      <div class="legend"><span>0</span><span class="legend-gradient"></span><span id="legend-high">More visits</span></div>
+      <p id="status" role="status">Loading aggregated data…</p>
+    </section>
+    <section class="panel ranking">
+      <h2>Countries &amp; regions</h2>
+      <ol id="country-list"></ol>
+    </section>
+    <footer><span id="updated">Source: GoatCounter</span><a href="https://github.com/abhishekhsingh/goatcounter-dashboard">Map asset: GoatCounter Dashboard</a></footer>
+  </main>
+</body>
+</html>

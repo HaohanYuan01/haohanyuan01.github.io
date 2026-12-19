@@ -17,8 +17,8 @@ header_pages:
   - about.md
   - _pages/essays.md
 
-# google analytics
-google_analytics_id      : R4tuGawAAAAJ # get google_analytics_id from https://analytics.google.com/analytics/
+# Visitor analytics
+goatcounter_url          : https://haohanyuan01.goatcounter.com
 
 # SEO Related
 google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
