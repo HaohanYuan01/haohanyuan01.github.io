@@ -1,0 +1,50 @@
+{
+  "updated": "2026-12-19T06:41:06.0261801+00:00",
+  "periods": {
+    "7": {
+      "start": "2026-12-13",
+      "countries": [
+        {
+          "code": "JP",
+          "count": 1
+        },
+        {
+          "code": "US",
+          "count": 1
+        }
+      ],
+      "total": 2,
+      "end": "2026-12-19"
+    },
+    "30": {
+      "start": "2026-11-20",
+      "countries": [
+        {
+          "code": "JP",
+          "count": 1
+        },
+        {
+          "code": "US",
+          "count": 1
+        }
+      ],
+      "total": 2,
+      "end": "2026-12-19"
+    },
+    "90": {
+      "start": "2026-09-21",
+      "countries": [
+        {
+          "code": "JP",
+          "count": 1
+        },
+        {
+          "code": "US",
+          "count": 1
+        }
+      ],
+      "total": 2,
+      "end": "2026-12-19"
+    }
+  }
+}
